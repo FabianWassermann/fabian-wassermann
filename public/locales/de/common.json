@@ -237,6 +237,10 @@
     }
   },
   "resume": {
+    "parqet": {
+      "company": "Parqet",
+      "title": "Fullstack-Entwickler"
+    },
     "feratel": {
       "company": "Feratel Media Technologies",
       "title": "IT-Schnittstellen-Support"

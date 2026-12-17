@@ -21,6 +21,7 @@ import image5 from '@/images/photos/image-5.webp'
 import image6 from '@/images/photos/image-6.webp'
 import logoHs2n from '@/images/logos/hs2n.webp'
 import logoFeratel from '@/images/logos/feratel.jpg'
+import logoParqet from '@/images/logos/parqet.png'
 import logoNeedNect from '@/images/logos/neednect.png'
 import logoConsens from '@/images/logos/consens.webp'
 import { generateRssFeed } from '@/lib/generateRssFeed'
@@ -197,14 +198,21 @@ function Resume() {
   const { t } = useTranslation('common')
   let resume = [
     {
-      company: 'Feratel Media Technologies',
-      title: 'IT Interfaces Support ',
-      logo: logoFeratel,
-      start: 'Feb 2025',
+      company: 'Parqet',
+      title: 'Fullstack Developer',
+      logo: logoParqet,
+      start: 'Oct 2026',
       end: {
         label: 'Present',
         dateTime: new Date().getFullYear(),
       },
+    },
+    {
+      company: 'Feratel Media Technologies',
+      title: 'IT Interfaces Support',
+      logo: logoFeratel,
+      start: 'Feb 2025',
+      end: 'Sep 2026',
     },
     {
       company: 'NeedNect - Solutions',
